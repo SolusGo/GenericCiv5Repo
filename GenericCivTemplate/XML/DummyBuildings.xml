@@ -1,0 +1,19 @@
+<GameData>
+	<!-- Dummy buildings are invisible buildings used by Lua to apply per-city yields, happiness, etc. -->
+	<BuildingClasses>
+		<Row><Type>BUILDINGCLASS_DUMMY_GENERIC_TRAIT</Type><DefaultBuilding>BUILDING_DUMMY_GENERIC_TRAIT</DefaultBuilding></Row>
+	</BuildingClasses>
+
+	<Buildings>
+		<Row>
+			<Type>BUILDING_DUMMY_GENERIC_TRAIT</Type>
+			<BuildingClass>BUILDINGCLASS_DUMMY_GENERIC_TRAIT</BuildingClass>
+			<Cost>-1</Cost>
+			<FaithCost>-1</FaithCost>
+			<GreatWorkCount>-1</GreatWorkCount>
+			<NukeImmune>true</NukeImmune>
+			<NeverCapture>true</NeverCapture>
+			<Description>TXT_KEY_BUILDING_DUMMY_GENERIC_TRAIT</Description>
+		</Row>
+	</Buildings>
+</GameData>

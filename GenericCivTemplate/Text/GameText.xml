@@ -1,0 +1,28 @@
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_CIV_GENERIC_DESC"><Text>Generic Civilization</Text></Row>
+		<Row Tag="TXT_KEY_CIV_GENERIC_SHORT_DESC"><Text>Generic Civ</Text></Row>
+		<Row Tag="TXT_KEY_CIV_GENERIC_ADJ"><Text>Generic</Text></Row>
+		<Row Tag="TXT_KEY_CIV_GENERIC_PEDIA"><Text>Placeholder Civilopedia text. Replace this with your civilization lore.</Text></Row>
+		<Row Tag="TXT_KEY_CIV_GENERIC_DOM"><Text>Generic Leader, your people await your command. Will your civilization stand the test of time?</Text></Row>
+		<Row Tag="TXT_KEY_LEADER_GENERIC"><Text>Generic Leader</Text></Row>
+		<Row Tag="TXT_KEY_LEADER_GENERIC_PEDIA"><Text>Placeholder leader Civilopedia text.</Text></Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_GENERIC"><Text>Generic Leader</Text></Row>
+		<Row Tag="TXT_KEY_TRAIT_GENERIC_CIV"><Text>Generic Trait: Placeholder trait text. Replace with your real trait.</Text></Row>
+		<Row Tag="TXT_KEY_TRAIT_GENERIC_CIV_SHORT"><Text>Generic Trait</Text></Row>
+		<Row Tag="TXT_KEY_UNIT_GENERIC_UNIQUE"><Text>Generic Unique Unit</Text></Row>
+		<Row Tag="TXT_KEY_UNIT_GENERIC_UNIQUE_HELP"><Text>Placeholder unique unit help text.</Text></Row>
+		<Row Tag="TXT_KEY_UNIT_GENERIC_UNIQUE_STRATEGY"><Text>Placeholder unique unit strategy text.</Text></Row>
+		<Row Tag="TXT_KEY_UNIT_GENERIC_UNIQUE_PEDIA"><Text>Placeholder unique unit Civilopedia text.</Text></Row>
+		<Row Tag="TXT_KEY_BUILDING_GENERIC_UNIQUE"><Text>Generic Unique Building</Text></Row>
+		<Row Tag="TXT_KEY_BUILDING_GENERIC_UNIQUE_HELP"><Text>Placeholder unique building help text.</Text></Row>
+		<Row Tag="TXT_KEY_BUILDING_GENERIC_UNIQUE_STRATEGY"><Text>Placeholder unique building strategy text.</Text></Row>
+		<Row Tag="TXT_KEY_BUILDING_GENERIC_UNIQUE_PEDIA"><Text>Placeholder unique building Civilopedia text.</Text></Row>
+		<Row Tag="TXT_KEY_PROMOTION_GENERIC_TRAIT_BONUS"><Text>Generic Trait Bonus</Text></Row>
+		<Row Tag="TXT_KEY_PROMOTION_GENERIC_TRAIT_BONUS_HELP"><Text>Placeholder promotion granted by this template.</Text></Row>
+		<Row Tag="TXT_KEY_BUILDING_DUMMY_GENERIC_TRAIT"><Text>Generic Trait Dummy Building</Text></Row>
+		<Row Tag="TXT_KEY_GENERIC_CITY_1"><Text>Generic Capital</Text></Row>
+		<Row Tag="TXT_KEY_GENERIC_CITY_2"><Text>Generic City Two</Text></Row>
+		<Row Tag="TXT_KEY_GENERIC_CITY_3"><Text>Generic City Three</Text></Row>
+	</Language_en_US>
+</GameData>

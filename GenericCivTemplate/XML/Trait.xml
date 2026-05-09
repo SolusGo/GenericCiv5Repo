@@ -1,0 +1,9 @@
+<GameData>
+	<Traits>
+		<Row>
+			<Type>TRAIT_GENERIC_CIV</Type>
+			<Description>TXT_KEY_TRAIT_GENERIC_CIV</Description>
+			<ShortDescription>TXT_KEY_TRAIT_GENERIC_CIV_SHORT</ShortDescription>
+		</Row>
+	</Traits>
+</GameData>

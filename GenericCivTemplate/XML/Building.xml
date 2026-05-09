@@ -1,0 +1,23 @@
+<GameData>
+	<Buildings>
+		<Row>
+			<Type>BUILDING_GENERIC_UNIQUE</Type>
+			<BuildingClass>BUILDINGCLASS_MARKET</BuildingClass>
+			<Cost>100</Cost>
+			<GoldMaintenance>0</GoldMaintenance>
+			<PrereqTech>TECH_CURRENCY</PrereqTech>
+			<Description>TXT_KEY_BUILDING_GENERIC_UNIQUE</Description>
+			<Civilopedia>TXT_KEY_BUILDING_GENERIC_UNIQUE_PEDIA</Civilopedia>
+			<Strategy>TXT_KEY_BUILDING_GENERIC_UNIQUE_STRATEGY</Strategy>
+			<Help>TXT_KEY_BUILDING_GENERIC_UNIQUE_HELP</Help>
+			<ArtDefineTag>MARKET</ArtDefineTag>
+			<MinAreaSize>-1</MinAreaSize>
+			<PortraitIndex>0</PortraitIndex>
+			<IconAtlas>GENERIC_BUILDING_ATLAS</IconAtlas>
+		</Row>
+	</Buildings>
+
+	<Building_YieldChanges>
+		<Row><BuildingType>BUILDING_GENERIC_UNIQUE</BuildingType><YieldType>YIELD_GOLD</YieldType><Yield>2</Yield></Row>
+	</Building_YieldChanges>
+</GameData>

@@ -1,0 +1,39 @@
+<GameData>
+	<Leaders>
+		<Row>
+			<Type>LEADER_GENERIC</Type>
+			<Description>TXT_KEY_LEADER_GENERIC</Description>
+			<Civilopedia>TXT_KEY_LEADER_GENERIC_PEDIA</Civilopedia>
+			<CivilopediaTag>TXT_KEY_CIVILOPEDIA_LEADERS_GENERIC</CivilopediaTag>
+			<ArtDefineTag>Washington_Scene.xml</ArtDefineTag>
+			<VictoryCompetitiveness>5</VictoryCompetitiveness>
+			<WonderCompetitiveness>5</WonderCompetitiveness>
+			<MinorCivCompetitiveness>5</MinorCivCompetitiveness>
+			<Boldness>5</Boldness>
+			<DiploBalance>5</DiploBalance>
+			<WarmongerHate>5</WarmongerHate>
+			<DenounceWillingness>5</DenounceWillingness>
+			<DoFWillingness>5</DoFWillingness>
+			<Loyalty>5</Loyalty>
+			<Neediness>5</Neediness>
+			<Forgiveness>5</Forgiveness>
+			<Chattiness>5</Chattiness>
+			<Meanness>5</Meanness>
+			<IconAtlas>GENERIC_LEADER_ATLAS</IconAtlas>
+			<PortraitIndex>0</PortraitIndex>
+		</Row>
+	</Leaders>
+
+	<Leader_Traits>
+		<Row>
+			<LeaderType>LEADER_GENERIC</LeaderType>
+			<TraitType>TRAIT_GENERIC_CIV</TraitType>
+		</Row>
+	</Leader_Traits>
+
+	<Leader_Flavors>
+		<Row><LeaderType>LEADER_GENERIC</LeaderType><FlavorType>FLAVOR_OFFENSE</FlavorType><Flavor>5</Flavor></Row>
+		<Row><LeaderType>LEADER_GENERIC</LeaderType><FlavorType>FLAVOR_SCIENCE</FlavorType><Flavor>5</Flavor></Row>
+		<Row><LeaderType>LEADER_GENERIC</LeaderType><FlavorType>FLAVOR_CULTURE</FlavorType><Flavor>5</Flavor></Row>
+	</Leader_Flavors>
+</GameData>

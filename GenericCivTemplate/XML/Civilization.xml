@@ -1,0 +1,38 @@
+<GameData>
+	<Civilizations>
+		<Row>
+			<Type>CIVILIZATION_GENERIC</Type>
+			<Description>TXT_KEY_CIV_GENERIC_DESC</Description>
+			<ShortDescription>TXT_KEY_CIV_GENERIC_SHORT_DESC</ShortDescription>
+			<Adjective>TXT_KEY_CIV_GENERIC_ADJ</Adjective>
+			<Civilopedia>TXT_KEY_CIV_GENERIC_PEDIA</Civilopedia>
+			<DefaultPlayerColor>PLAYERCOLOR_GENERIC_CIV</DefaultPlayerColor>
+			<ArtDefineTag>ART_DEF_CIVILIZATION_AMERICA</ArtDefineTag>
+			<ArtStyleType>ARTSTYLE_EUROPEAN</ArtStyleType>
+			<ArtStyleSuffix>_EURO</ArtStyleSuffix>
+			<ArtStylePrefix>EUROPEAN</ArtStylePrefix>
+			<IconAtlas>GENERIC_CIV_ATLAS</IconAtlas>
+			<AlphaIconAtlas>GENERIC_CIV_ATLAS</AlphaIconAtlas>
+			<PortraitIndex>0</PortraitIndex>
+			<MapImage>MapRandom512.dds</MapImage>
+			<DawnOfManQuote>TXT_KEY_CIV_GENERIC_DOM</DawnOfManQuote>
+			<DawnOfManImage>DOM_GenericCiv.dds</DawnOfManImage>
+			<Playable>true</Playable>
+			<AIPlayable>true</AIPlayable>
+		</Row>
+	</Civilizations>
+
+	<Civilization_Leaders><Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><LeaderheadType>LEADER_GENERIC</LeaderheadType></Row></Civilization_Leaders>
+	<Civilization_FreeBuildingClasses><Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><BuildingClassType>BUILDINGCLASS_PALACE</BuildingClassType></Row></Civilization_FreeBuildingClasses>
+	<Civilization_FreeTechs><Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><TechType>TECH_AGRICULTURE</TechType></Row></Civilization_FreeTechs>
+	<Civilization_FreeUnits><Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><UnitClassType>UNITCLASS_SETTLER</UnitClassType><Count>1</Count><UnitAIType>UNITAI_SETTLE</UnitAIType></Row></Civilization_FreeUnits>
+
+	<Civilization_CityNames>
+		<Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><CityName>TXT_KEY_GENERIC_CITY_1</CityName></Row>
+		<Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><CityName>TXT_KEY_GENERIC_CITY_2</CityName></Row>
+		<Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><CityName>TXT_KEY_GENERIC_CITY_3</CityName></Row>
+	</Civilization_CityNames>
+
+	<Civilization_UnitClassOverrides><Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><UnitClassType>UNITCLASS_SWORDSMAN</UnitClassType><UnitType>UNIT_GENERIC_UNIQUE</UnitType></Row></Civilization_UnitClassOverrides>
+	<Civilization_BuildingClassOverrides><Row><CivilizationType>CIVILIZATION_GENERIC</CivilizationType><BuildingClassType>BUILDINGCLASS_MARKET</BuildingClassType><BuildingType>BUILDING_GENERIC_UNIQUE</BuildingType></Row></Civilization_BuildingClassOverrides>
+</GameData>

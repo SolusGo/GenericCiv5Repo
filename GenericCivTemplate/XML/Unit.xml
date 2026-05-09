@@ -1,0 +1,47 @@
+<GameData>
+	<UnitPromotions>
+		<Row>
+			<Type>PROMOTION_GENERIC_TRAIT_BONUS</Type>
+			<Description>TXT_KEY_PROMOTION_GENERIC_TRAIT_BONUS</Description>
+			<Help>TXT_KEY_PROMOTION_GENERIC_TRAIT_BONUS_HELP</Help>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+			<CombatPercent>10</CombatPercent>
+		</Row>
+	</UnitPromotions>
+
+	<Units>
+		<Row>
+			<Type>UNIT_GENERIC_UNIQUE</Type>
+			<Class>UNITCLASS_SWORDSMAN</Class>
+			<PrereqTech>TECH_IRON_WORKING</PrereqTech>
+			<Combat>14</Combat>
+			<Cost>75</Cost>
+			<Moves>2</Moves>
+			<CombatClass>UNITCOMBAT_MELEE</CombatClass>
+			<Domain>DOMAIN_LAND</Domain>
+			<DefaultUnitAI>UNITAI_ATTACK</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_GENERIC_UNIQUE</Description>
+			<Civilopedia>TXT_KEY_UNIT_GENERIC_UNIQUE_PEDIA</Civilopedia>
+			<Strategy>TXT_KEY_UNIT_GENERIC_UNIQUE_STRATEGY</Strategy>
+			<Help>TXT_KEY_UNIT_GENERIC_UNIQUE_HELP</Help>
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<Pillage>true</Pillage>
+			<ObsoleteTech>TECH_STEEL</ObsoleteTech>
+			<GoodyHutUpgradeUnitClass>UNITCLASS_LONGSWORDSMAN</GoodyHutUpgradeUnitClass>
+			<AdvancedStartCost>20</AdvancedStartCost>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+			<UnitArtInfo>ART_DEF_UNIT_SWORDSMAN</UnitArtInfo>
+			<UnitFlagIconOffset>0</UnitFlagIconOffset>
+			<IconAtlas>GENERIC_UNIT_ATLAS</IconAtlas>
+			<PortraitIndex>0</PortraitIndex>
+			<MoveRate>BIPED</MoveRate>
+		</Row>
+	</Units>
+
+	<Unit_AITypes><Row><UnitType>UNIT_GENERIC_UNIQUE</UnitType><UnitAIType>UNITAI_ATTACK</UnitAIType></Row><Row><UnitType>UNIT_GENERIC_UNIQUE</UnitType><UnitAIType>UNITAI_DEFENSE</UnitAIType></Row></Unit_AITypes>
+	<Unit_ClassUpgrades><Row><UnitType>UNIT_GENERIC_UNIQUE</UnitType><UnitClassType>UNITCLASS_LONGSWORDSMAN</UnitClassType></Row></Unit_ClassUpgrades>
+	<Unit_FreePromotions><Row><UnitType>UNIT_GENERIC_UNIQUE</UnitType><PromotionType>PROMOTION_GENERIC_TRAIT_BONUS</PromotionType></Row></Unit_FreePromotions>
+</GameData>
